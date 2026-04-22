@@ -12,7 +12,7 @@ class CounterClass extends React.Component<{},StateType>
 
     }
     handleCounter=()=>{
-            this.setState({count:this.state.count+1});
+            this.setState((prev)=>({count:prev.count+1}));
 
     }
     componentDidMount(): void {
