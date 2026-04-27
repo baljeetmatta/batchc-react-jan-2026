@@ -25,6 +25,20 @@ const mySubmit=(data:any)=>{
         {errors.name?<p>{errors.name.message}</p>:""}
        
         <input type="text" {...register("age")}/>
+          {errors.age?<p>{errors.age.message}</p>:""}
+       
+         <input type="password" {...register("password")}/>
+         <input type="password" {...register("cpassword")}/>
+         
+         {errors.cpassword?<p>{errors.cpassword.message}</p>:""}
+        <input type="text" {...register("email")}/>
+         {errors.email?<p>{errors.email.message}</p>:""}
+        
+        <input type="checkbox" value="One" {...register("skills")}/>One
+       <input type="checkbox" value="Two" {...register("skills")}/>Two
+        <input type="checkbox" value="Three" {...register("skills")}/>Three
+         {errors.skills?<p>{errors.skills.message}</p>:""}
+        
         <input type="submit"/>
 
         </form>
