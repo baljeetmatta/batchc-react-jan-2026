@@ -1,4 +1,6 @@
 import * as yup from "yup"
+import { passwordSchema } from "./passwordSchema"
+//zod
 export const UserSchema=yup.object({
     name:yup.string()
     .trim()
@@ -8,7 +10,8 @@ export const UserSchema=yup.object({
     age:yup.number()
     // .min(18,"Age must be minimum 18")
     ,
-    password:yup.string().required("Password is required").min(6,"Password must of atlest 6 characters"),
+    password:passwordSchema,
+  //  password:yup.string().required("Password is required").min(6,"Password must of atlest 6 characters"),
     cpassword:yup.string()
               .oneOf([yup.ref("password")],"Password and Confirm Password Must Match"),
     email:yup.string()
