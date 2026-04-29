@@ -187,4 +187,9 @@ store.dispatch({
 })
 console.log(store.getState());
 
+//Command Required
+//npm i redux
+//to execute the ts file in react
+//npx ts-node redux.ts  
+
 
