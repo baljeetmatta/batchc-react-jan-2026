@@ -109,3 +109,20 @@ code {
   padding: 4px 8px;
   background: var(--code-bg);
 }
+#ProductDetails{
+  display:flex;
+  column-gap: 20px;
+  padding:20px;
+}
+#header{
+  display:flex;
+  justify-content: space-between;
+  background-color: #2e303a;
+  color:white;
+  padding:10px;
+}
+#header a{
+  color:white;
+  text-decoration: none;
+
+}

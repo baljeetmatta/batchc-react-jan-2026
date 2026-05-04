@@ -192,4 +192,6 @@ console.log(store.getState());
 //to execute the ts file in react
 //npx ts-node redux.ts  
 
-
+//Store, Action, Reducer
+// Toolkit
+//Store ->Slice(Reducer(actions))->Toolkit
